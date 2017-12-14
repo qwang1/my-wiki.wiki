@@ -1,1 +1,3 @@
-test
+Role-based access control (RBAC) is a method of regulating access to computer or network resources based on the roles of individual users within an enterprise. In this context, access is the ability of an individual user to perform a specific task, such as view, create, or modify a file. Roles are defined according to job competency, authority, and responsibility within the enterprise.
+
+基于角色的访问控制（RBAC）是一种基于个人用户在企业中的角色来调整对计算机或网络资源的访问的方法。在这种情况下，访问是个人用户执行特定任务（如查看，创建或修改文件）的能力。角色是根据企业内部的工作能力/资格、权限和责任来定义的。
